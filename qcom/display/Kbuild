@@ -105,8 +105,13 @@ dtbo-y += display/sa8155-adp-star-display.dtbo
 endif
 
 ifneq ($(CONFIG_ARCH_QTI_VM), y)
+ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+dtbo-$(CONFIG_EQS_DTB) += display/cape-sde.dtbo \
+		display/cape-sde-display-eqs-evt1-overlay.dtbo
+else
 dtbo-$(CONFIG_ARCH_CAPE) += display/cape-sde.dtbo \
 		display/cape-sde-display-qrd-overlay.dtbo
+endif # end of CONFIG_MMI_DEVICE_DTBS
 endif
 
 always-y    := $(dtb-y) $(dtbo-y)
