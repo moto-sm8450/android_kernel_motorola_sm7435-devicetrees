@@ -630,6 +630,7 @@ _platform_map = {
         "dtbo_list": [
             {"name": "cape-qrd-pm8010-overlay.dtbo"},
             {"name": "cape-eqs-evt1-overlay.dtbo", "product": "eqs"},
+            {"name": "cape-eqs-evt2-overlay.dtbo", "product": "eqs"},
         ],
     },
 }
