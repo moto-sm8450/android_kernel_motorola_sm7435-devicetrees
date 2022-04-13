@@ -626,6 +626,7 @@ _platform_map = {
                 "apq": True,
             },
             {"name": "cape-moto-eqs-base.dtb", "product": "eqs"},
+            {"name": "cape-v2-moto-eqs-base.dtb", "product": "eqs"},
         ],
         "dtbo_list": [
             {"name": "cape-qrd-pm8010-overlay.dtbo"},
