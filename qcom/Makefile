@@ -344,6 +344,8 @@ ifeq ($(CONFIG_EQS_DTB),y)
 CAPE_BASE_DTB += cape-moto-eqs-base.dtb cape-v2-moto-eqs-base.dtb
 CAPE_BOARDS += cape-eqs-evt1-overlay.dtbo
 CAPE_BOARDS += cape-eqs-evt2-overlay.dtbo
+CAPE_BOARDS += cape-eqs-dvt1a1-overlay.dtbo
+CAPE_BOARDS += cape-eqs-dvt1b1-overlay.dtbo
 endif
 
 else
