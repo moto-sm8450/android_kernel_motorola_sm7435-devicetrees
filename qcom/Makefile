@@ -351,6 +351,12 @@ CAPE_BOARDS += cape-eqs-dvt2b1-overlay.dtbo
 CAPE_BOARDS += cape-eqs-dvt2b3-overlay.dtbo
 endif
 
+ifeq ($(CONFIG_BRONCO_DTB),y)
+CAPE_BASE_DTB += cape-moto-bronco-base.dtb cape-v2-moto-bronco-base.dtb
+CAPE_BOARDS += cape-bronco-evt1-overlay.dtbo
+CAPE_BOARDS += cape-bronco-evt2-overlay.dtbo
+endif
+
 else
 CAPE_BASE_DTB += cape.dtb cape-v2.dtb capep.dtb
 
