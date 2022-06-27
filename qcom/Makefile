@@ -349,6 +349,7 @@ CAPE_BOARDS += cape-eqs-dvt1b1-overlay.dtbo
 CAPE_BOARDS += cape-eqs-dvt2a1-overlay.dtbo
 CAPE_BOARDS += cape-eqs-dvt2b1-overlay.dtbo
 CAPE_BOARDS += cape-eqs-dvt2b3-overlay.dtbo
+CAPE_BOARDS += cape-eqs-pvt1a-overlay.dtbo
 endif
 
 ifeq ($(CONFIG_BRONCO_DTB),y)
