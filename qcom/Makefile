@@ -340,6 +340,11 @@ parrot-overlays-dtb-$(CONFIG_ARCH_RAVELIN) += $(RAVELIN_BOARDS) $(RAVELIN_BASE_D
 dtb-y += $(parrot-dtb-y)
 
 ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+ifeq ($(CONFIG_ZEEKR_DTB),y)
+CAPE_BASE_DTB += cape-moto-zeekr-base.dtb
+CAPE_BOARDS += cape-zeekr-evb-overlay.dtbo
+endif
+
 ifeq ($(CONFIG_EQS_DTB),y)
 CAPE_BASE_DTB += cape-moto-eqs-base.dtb cape-v2-moto-eqs-base.dtb
 CAPE_BOARDS += cape-eqs-evt1-overlay.dtbo

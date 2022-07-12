@@ -629,6 +629,7 @@ _platform_map = {
             {"name": "cape-v2-moto-bronco-base.dtb", "product": "bronco"},
             {"name": "cape-moto-eqs-base.dtb", "product": "eqs"},
             {"name": "cape-v2-moto-eqs-base.dtb", "product": "eqs"},
+            {"name": "cape-moto-zeekr-base.dtb", "product": "zeekr"},
         ],
         "dtbo_list": [
             {"name": "cape-qrd-pm8010-overlay.dtbo"},
@@ -641,6 +642,7 @@ _platform_map = {
             {"name": "cape-eqs-dvt2b1-overlay.dtbo", "product": "eqs"},
             {"name": "cape-eqs-dvt2b3-overlay.dtbo", "product": "eqs"},
             {"name": "cape-eqs-pvt1a-overlay.dtbo", "product": "eqs"},
+            {"name": "cape-zeekr-evb-overlay.dtbo", "product": "zeekr"},
         ],
     },
 }
