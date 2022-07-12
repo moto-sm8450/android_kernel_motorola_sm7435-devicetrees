@@ -106,6 +106,8 @@ endif
 
 ifneq ($(CONFIG_ARCH_QTI_VM), y)
 ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+dtbo-$(CONFIG_ZEEKR_DTB) += display/cape-sde.dtbo \
+		display/cape-sde-display-zeekr-evb-overlay.dtbo
 dtbo-$(CONFIG_EQS_DTB) += display/cape-sde-eqs.dtbo \
 		display/cape-sde-display-eqs-evt1-overlay.dtbo
 dtbo-$(CONFIG_BRONCO_DTB) += display/cape-sde.dtbo \
