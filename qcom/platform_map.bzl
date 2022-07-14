@@ -629,7 +629,7 @@ _platform_map = {
             {"name": "cape-v2-moto-bronco-base.dtb", "product": "bronco"},
             {"name": "cape-moto-eqs-base.dtb", "product": "eqs"},
             {"name": "cape-v2-moto-eqs-base.dtb", "product": "eqs"},
-            {"name": "cape-moto-zeekr-base.dtb", "product": "zeekr"},
+            {"name": "cape-v2-moto-zeekr-base.dtb", "product": "zeekr"},
         ],
         "dtbo_list": [
             {"name": "cape-qrd-pm8010-overlay.dtbo"},
