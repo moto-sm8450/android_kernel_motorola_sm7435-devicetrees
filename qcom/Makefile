@@ -341,7 +341,7 @@ dtb-y += $(parrot-dtb-y)
 
 ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
 ifeq ($(CONFIG_ZEEKR_DTB),y)
-CAPE_BASE_DTB += cape-v2-moto-zeekr-base.dtb
+CAPE_BASE_DTB += cape-moto-zeekr-base.dtb cape-v2-moto-zeekr-base.dtb
 CAPE_BOARDS += cape-zeekr-evb-overlay.dtbo
 endif
 
