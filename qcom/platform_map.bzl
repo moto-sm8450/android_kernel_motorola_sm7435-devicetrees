@@ -594,7 +594,7 @@ _platform_map = {
             {"name": "parrot-mumba-evb-overlay.dtbo", "product": "mumba",},
             {"name": "parrot-mumba-5200ma-evb-overlay.dtbo", "product": "mumba",},
             {"name": "parrot-lamy-evb-overlay.dtbo", "product": "lamy",},
-            {"name": "parrot-genevn-evb0-overlay.dtbo", "product": "genevn",},
+            {"name": "parrot-genevn-evb-overlay.dtbo", "product": "genevn",},
             {"name": "ravelin-rumi-overlay.dtbo"},
             {"name": "ravelin-atp-overlay.dtbo"},
             {"name": "ravelin-idp-overlay.dtbo"},
