@@ -110,7 +110,7 @@ dtbo-$(CONFIG_ZEEKR_DTB) += display/cape-sde.dtbo \
 		display/cape-sde-display-zeekr-evb-overlay.dtbo
 dtbo-$(CONFIG_EQS_DTB) += display/cape-sde-eqs.dtbo \
 		display/cape-sde-display-eqs-evt1-overlay.dtbo
-dtbo-$(CONFIG_BRONCO_DTB) += display/cape-sde.dtbo \
+dtbo-$(CONFIG_BRONCO_DTB) += display/cape-sde-bronco.dtbo \
 		display/cape-sde-display-bronco-evb1-overlay.dtbo
 else
 dtbo-$(CONFIG_ARCH_CAPE) += display/cape-sde.dtbo \
