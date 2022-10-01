@@ -637,6 +637,7 @@ _platform_map = {
             {"name": "cape-bronco-evb1-overlay.dtbo", "product": "bronco"},
             {"name": "cape-bronco-evt1-overlay.dtbo", "product": "bronco"},
             {"name": "cape-bronco-evt2-overlay.dtbo", "product": "bronco"},
+            {"name": "cape-bronco-dvt2-overlay.dtbo", "product": "bronco"},
             {"name": "cape-eqs-evt1-overlay.dtbo", "product": "eqs"},
             {"name": "cape-eqs-evt2-overlay.dtbo", "product": "eqs"},
             {"name": "cape-eqs-dvt1a1-overlay.dtbo", "product": "eqs"},
