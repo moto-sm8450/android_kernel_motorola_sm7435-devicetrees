@@ -60,6 +60,10 @@ ifeq ($(CONFIG_LAMY_DTB),y)
 dtbo-y += parrot-lamy-bt.dtbo
 endif
 
+ifeq ($(CONFIG_AVATRN_DTB),y)
+dtbo-y += parrot-avatrn-bt.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
