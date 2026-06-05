@@ -28,7 +28,11 @@ dtbo-y += cape-ipa.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_PARROT),y)
+ifeq ($(CONFIG_GENEVN_DTB),y)
+dtbo-y += parrot-genevn-ipa.dtbo
+else
 dtbo-y += parrot-ipa.dtbo
+endif
 endif
 
 ifeq ($(CONFIG_ARCH_MONACO),y)

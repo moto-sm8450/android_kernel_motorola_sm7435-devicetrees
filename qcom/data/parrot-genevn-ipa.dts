@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: BSD-3-Clause
+
+#include "parrot-ipa.dts"
+
+&ipa_smmu_ap {
+	qcom,ipa-q6-smem-size = <36864>;
+};
