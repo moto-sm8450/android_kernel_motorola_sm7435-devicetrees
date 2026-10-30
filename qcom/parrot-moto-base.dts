@@ -26,7 +26,7 @@
 &reserved_memory {
 	/delete-node/ qcom_ramoops;
 	/delete-node/ hyp_region1@0x82200000;
-#if defined(CONFIG_PAROS_DTB) || defined(CONFIG_PARO_DTB)
+#if defined(CONFIG_AVATRN_DTB) || defined(CONFIG_GENEVN_DTB) || defined(CONFIG_PAROS_DTB) || defined(CONFIG_PARO_DTB)
 	/delete-node/ hyp_region@0x83600000;
 
 	hyp_mem: hyp_region@80000000 {
