@@ -54,6 +54,18 @@ ifeq ($(CONFIG_AVATRN_DTB),y)
 dtbo-y += st/parrot-avatrn-nfc.dtbo
 endif
 
+ifeq ($(CONFIG_BRONCO_DTB),y)
+dtbo-y += nxp/cape-bronco-nfc.dtbo
+endif
+
+ifeq ($(CONFIG_EQS_DTB),y)
+dtbo-y += st/cape-eqs-nfc.dtbo
+endif
+
+ifeq ($(CONFIG_ZEEKR_DTB),y)
+dtbo-y += nxp/cape-zeekr-nfc.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
